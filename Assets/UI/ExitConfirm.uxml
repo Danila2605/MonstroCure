@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page shop" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="shade" style="left: 0px; top: 0px; width: 1600px; height: 900px;"/>
+        <ui:VisualElement class="paint card" style="left: 315px; top: 156px; width: 970px; height: 590px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Закончить смену?" style="left: 482px; top: 268px; width: 636px; height: 81px; font-size: 44px;" picking-mode="Ignore"/>
+        <ui:Label class="ink " text="Прогресс после последнего сохранения будет потерян." style="left: 492px; top: 363px; width: 616px; height: 135px; font-size: 32px;" picking-mode="Ignore"/>
+        <ui:Button name="back" class="primary" text="Остаться" style="left: 448px; top: 541px; width: 340px; height: 82px; font-size: 26px;"/>
+        <ui:Button name="exit" class="danger" text="Выйти" style="left: 813px; top: 541px; width: 340px; height: 82px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

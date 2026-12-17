@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint ribbon" style="left: 420px; top: 16px; width: 760px; height: 116px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" text="Настройки" style="left: 496px; top: 24px; width: 608px; height: 84px; font-size: 36px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint paper" style="left: 135px; top: 139px; width: 647px; height: 578px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Звук" style="left: 248px; top: 211px; width: 424px; height: 79px; font-size: 38px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint paper" style="left: 815px; top: 139px; width: 647px; height: 578px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Игра и экран" style="left: 928px; top: 211px; width: 424px; height: 79px; font-size: 38px;" picking-mode="Ignore"/>
+        <ui:Label class="ink left" text="Общая громкость" style="left: 234px; top: 302px; width: 336px; height: 45px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:Label name="volume-value" class="ink green" style="left: 581px; top: 302px; width: 91px; height: 45px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Slider name="volume" style="left: 234px; top: 340px; width: 439px; height: 45px;" low-value="0" high-value="100"/>
+        <ui:Label class="ink left" text="Музыка" style="left: 234px; top: 408px; width: 336px; height: 45px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:Label name="music-value" class="ink green" style="left: 581px; top: 408px; width: 91px; height: 45px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Slider name="music" style="left: 234px; top: 446px; width: 439px; height: 45px;" low-value="0" high-value="100"/>
+        <ui:Label class="ink left" text="Звуки аптеки" style="left: 234px; top: 514px; width: 336px; height: 45px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:Label name="effects-value" class="ink green" style="left: 581px; top: 514px; width: 91px; height: 45px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Slider name="effects" style="left: 234px; top: 552px; width: 439px; height: 45px;" low-value="0" high-value="100"/>
+        <ui:Label class="ink left" text="Язык" style="left: 915px; top: 305px; width: 275px; height: 54px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:DropdownField name="language" style="left: 1192px; top: 305px; width: 161px; height: 53px;"/>
+        <ui:Label class="ink left" text="Полный экран" style="left: 915px; top: 382px; width: 275px; height: 54px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:Toggle name="fullscreen" style="left: 1192px; top: 382px; width: 161px; height: 53px;"/>
+        <ui:Label class="ink left" text="Подсказки" style="left: 915px; top: 459px; width: 275px; height: 54px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:Toggle name="hints" style="left: 1192px; top: 459px; width: 161px; height: 53px;"/>
+        <ui:Label class="ink left" text="Субтитры" style="left: 915px; top: 536px; width: 275px; height: 54px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:Toggle name="subtitles" style="left: 1192px; top: 536px; width: 161px; height: 53px;"/>
+        <ui:Button name="back" class="secondary" text="Отмена" style="left: 60px; top: 778px; width: 370px; height: 83px; font-size: 24px;"/>
+        <ui:Button name="save" class="primary" text="Сохранить настройки" style="left: 982px; top: 767px; width: 550px; height: 99px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

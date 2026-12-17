@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page outside" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint paper" style="left: 73px; top: 51px; width: 770px; height: 795px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Monstro Cure" style="left: 193px; top: 154px; width: 531px; height: 85px; font-size: 54px;" picking-mode="Ignore"/>
+        <ui:Label class="ink green" text="Команда ночной аптеки" style="left: 168px; top: 246px; width: 582px; height: 57px; font-size: 29px;" picking-mode="Ignore"/>
+        <ui:Label class="ink " text="Геймдизайн и история" style="left: 183px; top: 336px; width: 558px; height: 52px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label class="ink " text="Иллюстрации и персонажи" style="left: 183px; top: 393px; width: 558px; height: 52px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label class="ink " text="Интерфейс и игровой опыт" style="left: 183px; top: 450px; width: 558px; height: 52px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label class="ink " text="Музыка и звуки аптеки" style="left: 183px; top: 507px; width: 558px; height: 52px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label class="ink muted" text="Спасибо за заботу о монстрах!" style="left: 174px; top: 578px; width: 576px; height: 54px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:Button name="back" class="primary" text="В главное меню" style="left: 241px; top: 670px; width: 438px; height: 82px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

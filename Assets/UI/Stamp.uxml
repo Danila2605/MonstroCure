@@ -1,0 +1,31 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint ribbon" style="left: 347px; top: 16px; width: 906px; height: 116px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" style="left: 437.59999999999997px; top: 24px; width: 724.8000000000001px; height: 84px; font-size: 32px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint paper" style="left: 121px; top: 141px; width: 609px; height: 599px;" picking-mode="Ignore"/>
+        <ui:Label name="sub" class="ink title" style="left: 211px; top: 212px; width: 429px; height: 52px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="seal" style="left: 252px; top: 266px; width: 344px; height: 344px;"/>
+        <ui:Label name="caption" class="ink " style="left: 187px; top: 611px; width: 478px; height: 54px; font-size: 19px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint card" style="left: 739px; top: 181px; width: 797px; height: 516px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Образец ночи" style="left: 854px; top: 238px; width: 561px; height: 56px; font-size: 31px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="seal-sample" style="left: 840px; top: 300px; width: 260px; height: 260px;" picking-mode="Ignore"/>
+        <ui:Label class="ink muted" text="Лупа ×2 · Перетащите её на нужную деталь и нажмите на неё через стекло." style="left: 849px; top: 551px; width: 567px; height: 72px; font-size: 20px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="loupe" picking-mode="Ignore">
+            <ui:VisualElement name="lens-handle"/>
+            <ui:VisualElement name="seal-lens">
+                <ui:VisualElement class="sight" picking-mode="Ignore"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="mark0" class="ink" text="–" style="left: 1117px; top: 345px; width: 52px; height: 43px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label text="Летучая мышь" class="ink left" style="left: 1172px; top: 345px; width: 250px; height: 43px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="mark1" class="ink" text="–" style="left: 1117px; top: 406px; width: 52px; height: 43px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label name="stars" class="ink left" style="left: 1172px; top: 406px; width: 250px; height: 43px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="mark2" class="ink" text="–" style="left: 1117px; top: 467px; width: 52px; height: 43px; font-size: 26px;" picking-mode="Ignore"/>
+        <ui:Label text="Обводка" class="ink left" style="left: 1172px; top: 467px; width: 250px; height: 43px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Button name="back" class="secondary" text="К рецепту" style="left: 60px; top: 778px; width: 370px; height: 83px; font-size: 24px;"/>
+        <ui:VisualElement class="paint label" style="left: 440px; top: 770px; width: 581px; height: 99px;" picking-mode="Ignore"/>
+        <ui:Label name="feedback" class="ink title" style="left: 486.48px; top: 770px; width: 488.03999999999996px; height: 99px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:Button name="next" class="secondary" style="left: 1034px; top: 768px; width: 522px; height: 103px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>
+

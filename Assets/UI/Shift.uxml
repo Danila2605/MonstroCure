@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page outside" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint paper" style="left: 58px; top: 86px; width: 753px; height: 772px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" style="left: 141px; top: 185px; width: 583px; height: 85px; font-size: 34px;" picking-mode="Ignore"/>
+        <ui:Label name="sub" class="ink muted" style="left: 158px; top: 274px; width: 549px; height: 43px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="shift-text" class="ink " style="left: 150px; top: 320px; width: 565px; height: 243px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="name-box" style="left: 150px; top: 327px; width: 567px; height: 225px;">
+            <ui:Label class="ink title" text="Как вас называть?" style="left: 0px; top: 0px; width: 567px; height: 53px; font-size: 30px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint label" style="left: 24px; top: 68px; width: 519px; height: 94px;" picking-mode="Ignore"/>
+            <ui:TextField name="player-name" class="entry" style="left: 76px; top: 84px; width: 414px; height: 62px; font-size: 27px;" max-length="20" multiline="false" is-delayed="false"/>
+            <ui:Label class="ink muted" text="Имя появится на бейдже" style="left: 0px; top: 163px; width: 567px; height: 50px; font-size: 21px;" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:Button name="next" class="primary" style="left: 178px; top: 577px; width: 510px; height: 91px; font-size: 28px;"/>
+        <ui:Button name="stock" class="secondary" text="Проверить запасы" style="left: 222px; top: 687px; width: 424px; height: 70px; font-size: 24px;"/>
+    </ui:VisualElement>
+</ui:UXML>

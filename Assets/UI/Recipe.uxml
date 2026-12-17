@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page shop" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement name="patient-art" class="paint portrait" style="left: 23px; top: 137px; width: 555px; height: 583px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 72px; top: 722px; width: 477px; height: 72px;" picking-mode="Ignore"/>
+        <ui:Label name="patient" class="ink title" style="left: 110.16px; top: 722px; width: 400.68px; height: 72px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint cloud" style="left: 500px; top: 141px; width: 508px; height: 357px;" picking-mode="Ignore"/>
+        <ui:Label name="dialog" class="ink " style="left: 579px; top: 196px; width: 352px; height: 216px; font-size: 25px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 495px; top: 501px; width: 518px; height: 72px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" style="left: 536.44px; top: 501px; width: 435.12px; height: 72px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 481px; top: 589px; width: 540px; height: 65px;" picking-mode="Ignore"/>
+        <ui:Label name="sub" class="ink title" style="left: 524.2px; top: 589px; width: 453.59999999999997px; height: 65px; font-size: 19px;" picking-mode="Ignore"/>
+        <ui:Button name="ask" class="wood" text="Спросить о рецепте" style="left: 552px; top: 763px; width: 442px; height: 83px; font-size: 23px;"/>
+        <ui:VisualElement class="paint paper" style="left: 1008px; top: 104px; width: 558px; height: 624px;" picking-mode="Ignore"/>
+        <ui:Label name="recipe-title" class="ink title" style="left: 1099px; top: 159px; width: 370px; height: 72px; font-size: 36px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-0" class="paint icon" style="left: 1080px; top: 237px; width: 75px; height: 75px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-0" class="ink left" style="left: 1168px; top: 239px; width: 307px; height: 70px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-1" class="paint icon" style="left: 1080px; top: 320px; width: 75px; height: 75px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-1" class="ink left" style="left: 1168px; top: 322px; width: 307px; height: 70px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-2" class="paint icon" style="left: 1080px; top: 403px; width: 75px; height: 75px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-2" class="ink left" style="left: 1168px; top: 405px; width: 307px; height: 70px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="seal" style="left: 1206px; top: 487px; width: 155px; height: 155px;"/>
+        <ui:Label name="payment" class="ink green" style="left: 1100px; top: 640px; width: 373px; height: 42px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:Button name="next" class="primary" style="left: 1024px; top: 751px; width: 536px; height: 104px; font-size: 28px;"/>
+    </ui:VisualElement>
+</ui:UXML>

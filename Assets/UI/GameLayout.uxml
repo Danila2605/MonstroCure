@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="stage" class="stage" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement name="host" style="left: 0px; top: 0px; width: 1600px; height: 900px;"/>
+        <ui:VisualElement name="header" class="hud" style="left: 0px; top: 0px; width: 1600px; height: 108px;" picking-mode="Ignore">
+            <ui:VisualElement class="paint label" style="left: 58px; top: 25px; width: 219px; height: 72px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint moon" style="left: 26px; top: 15px; width: 94px; height: 94px;" picking-mode="Ignore"/>
+            <ui:Label name="footer-night" class="ink title" text="Ночь 1" style="left: 115px; top: 24px; width: 139px; height: 73px; font-size: 27px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="navigation" style="left: 297px; top: 22px; width: 920px; height: 80px;">
+                <ui:Button name="nav-shift" class="nav" text="Смена" style="left: 0px; top: 0px; width: 224px; height: 73px; font-size: 23px;"/>
+                <ui:Button name="nav-recipe" class="nav" text="Рецепт" style="left: 231px; top: 0px; width: 224px; height: 73px; font-size: 23px;"/>
+                <ui:Button name="nav-alchemy" class="nav" text="Алхимия" style="left: 462px; top: 0px; width: 224px; height: 73px; font-size: 23px;"/>
+                <ui:Button name="nav-inventory" class="nav" text="Запасы" style="left: 693px; top: 0px; width: 224px; height: 73px; font-size: 23px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="paint label" style="left: 1248px; top: 25px; width: 218px; height: 72px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 1228px; top: 18px; width: 86px; height: 86px;" picking-mode="Ignore"/>
+            <ui:Label name="money" class="ink title" text="180" style="left: 1300px; top: 24px; width: 147px; height: 73px; font-size: 28px;" picking-mode="Ignore"/>
+            <ui:Button name="menu" class="gear" style="left: 1487px; top: 19px; width: 83px; height: 83px; font-size: 26px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,117 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint ribbon" style="left: 420px; top: 16px; width: 760px; height: 116px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" text="Корзина" style="left: 496px; top: 24px; width: 608px; height: 84px; font-size: 36px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint paper" style="left: 91px; top: 127px; width: 900px; height: 609px;" picking-mode="Ignore"/>
+        <ui:Button name="tab-0" class="tab" text="Полка 1" style="left: 257px; top: 185px; width: 282px; height: 55px; font-size: 22px;"/>
+        <ui:Button name="tab-1" class="tab" text="Полка 2" style="left: 545px; top: 185px; width: 282px; height: 55px; font-size: 22px;"/>
+        <ui:VisualElement name="item-0" style="left: 196px; top: 249px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-0" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Болотный мох" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-0" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-0" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-0" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-0" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-0" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-1" style="left: 196px; top: 325px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-1" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Ночная роса" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-1" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-1" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-1" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-1" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-1" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-2" style="left: 196px; top: 401px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-2" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Лунная пыль" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-2" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-2" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-2" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-2" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-2" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-3" style="left: 196px; top: 477px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-3" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Сонный гриб" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-3" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-3" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-3" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-3" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-3" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-4" style="left: 196px; top: 553px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-4" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Звездоцвет" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-4" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-4" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-4" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-4" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-4" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-5" style="left: 196px; top: 249px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-5" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Янтарная смола" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-5" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-5" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-5" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-5" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-5" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-6" style="left: 196px; top: 325px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-6" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Морозная мята" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-6" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-6" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-6" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-6" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-6" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-7" style="left: 196px; top: 401px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-7" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Эхо-кристалл" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-7" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-7" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-7" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-7" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-7" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-8" style="left: 196px; top: 477px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-8" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Огнеягода" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-8" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-8" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-8" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-8" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-8" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-9" style="left: 196px; top: 553px; width: 704px; height: 75px;">
+            <ui:VisualElement name="icon-9" class="paint icon" style="left: 4px; top: 0px; width: 66px; height: 66px;" picking-mode="Ignore"/>
+            <ui:Label class="ink left" text="Перо совы" style="left: 85px; top: 1px; width: 242px; height: 39px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Label name="remaining-9" class="ink muted left" style="left: 85px; top: 36px; width: 267px; height: 32px; font-size: 17px;" picking-mode="Ignore"/>
+            <ui:VisualElement class="paint coin" style="left: 336px; top: 16px; width: 39px; height: 39px;" picking-mode="Ignore"/>
+            <ui:Label name="price-9" class="ink " style="left: 377px; top: 7px; width: 53px; height: 55px; font-size: 22px;" picking-mode="Ignore"/>
+            <ui:Button name="minus-9" class="secondary" text="−" style="left: 450px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+            <ui:Label name="qty-9" class="ink " style="left: 519px; top: 8px; width: 66px; height: 53px; font-size: 24px;" picking-mode="Ignore"/>
+            <ui:Button name="plus-9" class="primary" text="+" style="left: 589px; top: 6px; width: 65px; height: 57px; font-size: 24px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="paint card" style="left: 982px; top: 193px; width: 562px; height: 487px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint parcel" style="left: 1193px; top: 224px; width: 153px; height: 153px;" picking-mode="Ignore"/>
+        <ui:Label name="stock-after" class="ink " style="left: 1071px; top: 386px; width: 384px; height: 66px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="total" class="ink green" style="left: 1050px; top: 457px; width: 423px; height: 55px; font-size: 31px;" picking-mode="Ignore"/>
+        <ui:Label name="balance" class="ink " style="left: 1040px; top: 524px; width: 446px; height: 60px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="sub" class="ink muted" style="left: 1072px; top: 581px; width: 382px; height: 62px; font-size: 18px;" picking-mode="Ignore"/>
+        <ui:Button name="back" class="secondary" text="Назад" style="left: 60px; top: 778px; width: 370px; height: 83px; font-size: 24px;"/>
+        <ui:Button name="pay" class="primary" style="left: 1034px; top: 766px; width: 508px; height: 100px; font-size: 25px;"/>
+    </ui:VisualElement>
+</ui:UXML>

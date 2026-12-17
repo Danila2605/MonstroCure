@@ -1,0 +1,74 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint paper" style="left: 45px; top: 129px; width: 516px; height: 604px;" picking-mode="Ignore"/>
+        <ui:Button name="tab-0" class="tab" text="Полка 1" style="left: 112px; top: 201px; width: 188px; height: 53px; font-size: 22px;"/>
+        <ui:Button name="tab-1" class="tab" text="Полка 2" style="left: 306px; top: 201px; width: 188px; height: 53px; font-size: 22px;"/>
+        <ui:VisualElement name="item-0" style="left: 95px; top: 263px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-0" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-0" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-0" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-1" style="left: 95px; top: 338px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-1" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-1" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-1" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-2" style="left: 95px; top: 413px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-2" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-2" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-2" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-3" style="left: 95px; top: 488px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-3" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-3" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-3" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-4" style="left: 95px; top: 563px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-4" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-4" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-4" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-5" style="left: 95px; top: 263px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-5" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-5" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-5" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-6" style="left: 95px; top: 338px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-6" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-6" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-6" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-7" style="left: 95px; top: 413px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-7" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-7" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-7" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-8" style="left: 95px; top: 488px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-8" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-8" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-8" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="item-9" style="left: 95px; top: 563px; width: 424px; height: 72px;">
+            <ui:VisualElement name="icon-9" class="paint icon" style="left: 9px; top: 0px; width: 67px; height: 67px;" picking-mode="Ignore"/>
+            <ui:Label name="stock-9" class="ink left" style="left: 83px; top: 0px; width: 239px; height: 68px; font-size: 20px;" picking-mode="Ignore"/>
+            <ui:Button name="add-9" class="primary" text="+" style="left: 326px; top: 4px; width: 63px; height: 57px; font-size: 26px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="pot-art" class="paint pot" style="left: 556px; top: 156px; width: 493px; height: 503px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="progress" style="left: 609px; top: 685px; width: 380px; height: 37px;" picking-mode="Ignore">
+            <ui:Label name="potion-percent" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="paint paper" style="left: 1046px; top: 136px; width: 508px; height: 595px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" style="left: 1138px; top: 206px; width: 324px; height: 74px; font-size: 33px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-0" class="paint icon" style="left: 1114px; top: 284px; width: 69px; height: 69px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-0" class="ink left" style="left: 1192px; top: 287px; width: 285px; height: 66px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-1" class="paint icon" style="left: 1114px; top: 364px; width: 69px; height: 69px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-1" class="ink left" style="left: 1192px; top: 367px; width: 285px; height: 66px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="dose-art-2" class="paint icon" style="left: 1114px; top: 444px; width: 69px; height: 69px;" picking-mode="Ignore"/>
+        <ui:Label name="dose-2" class="ink left" style="left: 1192px; top: 447px; width: 285px; height: 66px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:Label name="extra" class="ink danger" style="left: 1122px; top: 518px; width: 354px; height: 49px; font-size: 20px;" picking-mode="Ignore"/>
+        <ui:Button name="reset" class="secondary" text="Очистить котёл" style="left: 1122px; top: 579px; width: 357px; height: 64px; font-size: 21px;"/>
+        <ui:Button name="back" class="secondary" text="К рецепту" style="left: 60px; top: 778px; width: 370px; height: 83px; font-size: 24px;"/>
+        <ui:Button name="mix" class="primary" text="Удерживайте для смешивания" style="left: 471px; top: 769px; width: 656px; height: 96px; font-size: 26px;"/>
+        <ui:Button name="give" class="primary" text="Выдать лекарство" style="left: 1163px; top: 779px; width: 399px; height: 81px; font-size: 22px;"/>
+    </ui:VisualElement>
+</ui:UXML>

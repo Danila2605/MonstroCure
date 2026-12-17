@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page outside" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="veil" style="left: 36px; top: 90px; width: 620px; height: 740px;"/>
+        <ui:Label class="ink title light" text="Monstro" style="left: 55px; top: 121px; width: 580px; height: 119px; font-size: 99px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title gold" text="Cure" style="left: 70px; top: 213px; width: 550px; height: 120px; font-size: 105px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint ribbon" style="left: 132px; top: 339px; width: 428px; height: 88px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Ночная аптека" style="left: 167px; top: 340px; width: 358px; height: 72px; font-size: 29px;" picking-mode="Ignore"/>
+        <ui:Button name="play" class="primary" text="Новая игра" style="left: 123px; top: 448px; width: 450px; height: 81px; font-size: 30px;"/>
+        <ui:Button name="resume" class="secondary" text="Сохранения" style="left: 123px; top: 535px; width: 450px; height: 81px; font-size: 30px;"/>
+        <ui:Button name="settings" class="wood" text="Настройки" style="left: 123px; top: 622px; width: 450px; height: 81px; font-size: 30px;"/>
+        <ui:Button name="credits" class="wood" text="Авторы" style="left: 123px; top: 709px; width: 450px; height: 81px; font-size: 30px;"/>
+    </ui:VisualElement>
+</ui:UXML>

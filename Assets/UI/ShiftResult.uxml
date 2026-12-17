@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint ribbon" style="left: 420px; top: 16px; width: 760px; height: 116px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" text="Итоги смены" style="left: 496px; top: 24px; width: 608px; height: 84px; font-size: 36px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint book" style="left: 100px; top: 110px; width: 1400px; height: 695px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Посетители" style="left: 259px; top: 206px; width: 468px; height: 68px; font-size: 37px;" picking-mode="Ignore"/>
+        <ui:Label name="stats" class="ink " style="left: 287px; top: 285px; width: 434px; height: 276px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Касса" style="left: 832px; top: 206px; width: 468px; height: 68px; font-size: 37px;" picking-mode="Ignore"/>
+        <ui:Label name="ledger" class="ink " style="left: 860px; top: 285px; width: 434px; height: 276px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 214px; top: 759px; width: 565px; height: 92px;" picking-mode="Ignore"/>
+        <ui:Label name="total" class="ink title" style="left: 259.2px; top: 759px; width: 474.59999999999997px; height: 92px; font-size: 24px;" picking-mode="Ignore"/>
+        <ui:Button name="next" class="primary" text="За ингредиентами" style="left: 921px; top: 751px; width: 507px; height: 102px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

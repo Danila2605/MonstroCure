@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page shop" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="shade" style="left: 0px; top: 0px; width: 1600px; height: 900px;"/>
+        <ui:VisualElement class="paint paper" style="left: 389px; top: 45px; width: 822px; height: 810px;" picking-mode="Ignore"/>
+        <ui:Label class="ink title" text="Смена на паузе" style="left: 529px; top: 146px; width: 542px; height: 73px; font-size: 43px;" picking-mode="Ignore"/>
+        <ui:Label name="info" class="ink " style="left: 495px; top: 216px; width: 610px; height: 108px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Button name="resume" class="primary" text="Продолжить" style="left: 568px; top: 343px; width: 464px; height: 80px; font-size: 26px;"/>
+        <ui:Button name="settings" class="wood" text="Настройки" style="left: 568px; top: 439px; width: 464px; height: 80px; font-size: 26px;"/>
+        <ui:Button name="help" class="wood" text="Как играть" style="left: 568px; top: 535px; width: 464px; height: 80px; font-size: 26px;"/>
+        <ui:Button name="exit" class="secondary" text="В главное меню" style="left: 568px; top: 631px; width: 464px; height: 80px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

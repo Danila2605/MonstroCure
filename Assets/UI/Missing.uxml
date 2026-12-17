@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page shop" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement name="pot-art" class="paint pot" style="left: 84px; top: 168px; width: 573px; height: 574px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint paper" style="left: 721px; top: 97px; width: 795px; height: 643px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" text="Банка пуста" style="left: 849px; top: 172px; width: 535px; height: 87px; font-size: 37px;" picking-mode="Ignore"/>
+        <ui:VisualElement name="missing-art" class="paint icon" style="left: 1044px; top: 265px; width: 154px; height: 154px;" picking-mode="Ignore"/>
+        <ui:Label name="need" class="ink green" style="left: 838px; top: 419px; width: 553px; height: 53px; font-size: 28px;" picking-mode="Ignore"/>
+        <ui:Label name="shortage" class="ink " style="left: 812px; top: 478px; width: 610px; height: 44px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Label name="cost" class="ink " style="left: 799px; top: 527px; width: 635px; height: 49px; font-size: 22px;" picking-mode="Ignore"/>
+        <ui:Label name="sub" class="ink muted" text="Получите нужные ингредиенты у Грыза." style="left: 842px; top: 581px; width: 550px; height: 82px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:Button name="back" class="secondary" text="К рецепту" style="left: 60px; top: 778px; width: 370px; height: 83px; font-size: 24px;"/>
+        <ui:Button name="advance" class="wood" text="Взять у клиники" style="left: 587px; top: 779px; width: 415px; height: 84px; font-size: 24px;"/>
+        <ui:Button name="shop" class="primary" text="К Грызу" style="left: 1102px; top: 767px; width: 412px; height: 97px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,314 @@
+.root {
+    flex-grow: 1;
+    overflow: hidden;
+    background-color: #1b1124;
+}
+
+.stage {
+    position: absolute;
+    transform-origin: 0 0;
+    overflow: hidden;
+}
+
+.stage VisualElement,
+.stage Label,
+.stage Button,
+.stage TextField,
+.stage ProgressBar,
+.stage Slider,
+.stage Toggle,
+.stage DropdownField {
+    margin: 0;
+}
+
+#host, .page, .hud, .page > *, .hud > *, #navigation > *,
+.paint, .ink, .page Button {
+    position: absolute;
+}
+
+.page, .paint, Button, .slots .card, .slots .heading, .slots .muted, .slots .subtitle {
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.page {
+    transition-property: opacity, translate;
+    transition-duration: 0.22s;
+    opacity: 1;
+}
+
+.page.hidden-motion {
+    opacity: 0;
+    translate: 0 14px;
+}
+
+.ink, .slots Label {
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    white-space: normal;
+    color: #442619;
+    padding: 0;
+}
+
+.title, .slots .heading {
+    -unity-font-style: bold-and-italic;
+}
+
+.left { -unity-text-align: middle-left; }
+.light { color: #fff1ca; }
+.gold { color: #ffcf74; }
+.muted { color: #784327; }
+.green { color: #10584e; }
+.danger { color: #9e2535; }
+.portrait, .icon, .pot, .goblin { -unity-background-scale-mode: scale-to-fit; }
+
+.shade { background-color: rgba(26,14,39,0.61); }
+.veil {
+    background-color: rgba(20,13,43,0.52);
+    border-radius: 84px;
+}
+
+Button {
+    background-color: transparent;
+    border-width: 0;
+    padding: 0;
+    background-image: url("../Resources/Watercolor/wood.png");
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: #fff2ce;
+    font-size: 24px;
+    transition-property: scale, -unity-background-image-tint-color;
+    transition-duration: 0.13s;
+}
+
+Button.primary, Button.active { background-image: url("../Resources/Watercolor/teal.png"); }
+Button.secondary { background-image: url("../Resources/Watercolor/plum.png"); }
+Button.danger { background-image: url("../Resources/Watercolor/red.png"); color: #fff2ce; }
+Button:hover { scale: 1.035 1.035; color: white; }
+Button:active { scale: 0.96 0.96; }
+Button:disabled { -unity-background-image-tint-color: #9f9290; color: #d7cebe; }
+Button.gear:hover { rotate: 12deg; }
+
+#loupe {
+    left: 344px;
+    top: 358px;
+    width: 160px;
+    height: 160px;
+}
+#seal-lens {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 80px;
+    border-width: 7px;
+    border-color: #b97a2d;
+    border-top-color: #f2bf62;
+    border-bottom-color: #855022;
+    background-color: transparent;
+    overflow: visible;
+}
+#lens-handle {
+    position: absolute;
+    left: 161px;
+    top: 111px;
+    width: 28px;
+    height: 88px;
+    rotate: -52deg;
+    background-color: #613328;
+    border-color: #c38a41;
+    border-width: 4px;
+    border-radius: 14px;
+}
+.sight {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 62px;
+    height: 62px;
+    translate: -50% -50%;
+    border-color: rgba(159, 87, 26, 0.42);
+    border-width: 2px;
+    border-radius: 31px;
+}
+#loupe.found .sight { border-color: #b72434; }
+
+.entry, .entry .unity-base-field__input, .entry .unity-text-field__input, .entry .unity-text-element {
+    background-image: none;
+    background-color: transparent;
+    color: #174e48;
+    font-size: 25px;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+    --unity-cursor-color: #442619;
+    --unity-selection-color: #b6d2ab;
+}
+#player-name.empty-name, #player-name.empty-name * {
+    --unity-cursor-color: rgba(0, 0, 0, 0);
+}
+
+.empty-name-caret {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 2px;
+    height: 30px;
+    translate: -50% -50%;
+    background-color: #174e48;
+}
+
+Button.atlas-item {
+    background-image: none;
+    background-color: transparent;
+}
+Button.atlas-item.selected {
+    translate: 0 -12px;
+}
+Button.atlas-item.selected .paper {
+    -unity-background-image-tint-color: #b7efce;
+}
+Button.atlas-item.rejected .paper {
+    -unity-background-image-tint-color: #ffb6a6;
+}
+
+#progress, #potion-percent {
+    background-image: none;
+    background-color: transparent;
+    border-width: 0;
+    padding: 0;
+}
+
+#potion-percent {
+    flex-grow: 1;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    font-size: 21px;
+    color: #fff3da;
+    -unity-text-outline-color: #281530;
+    -unity-text-outline-width: 2px;
+}
+
+Slider .unity-base-slider__tracker {
+    top: 50%;
+    margin-top: -5px;
+    height: 10px;
+    border-width: 0;
+    border-radius: 6px;
+    background-color: #9e6637;
+}
+Slider .unity-base-slider__dragger {
+    top: 50%;
+    margin-top: -18px;
+    width: 36px;
+    height: 36px;
+    background-color: transparent;
+    border-width: 0;
+    background-image: url("../Resources/Watercolor/coin.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+Toggle .unity-toggle__input { justify-content: center; }
+Toggle .unity-toggle__checkmark {
+    width: 41px;
+    height: 41px;
+    border-radius: 11px;
+    background-color: #5e3444;
+    border-color: #b87d37;
+    border-width: 3px;
+}
+Toggle:checked .unity-toggle__checkmark { background-color: #126358; }
+#language .unity-base-field__input {
+    background-color: #55304a;
+    border-color: #b87d37;
+    border-radius: 14px;
+    padding: 8px;
+}
+#language .unity-base-popup-field__text { color: #fff1ca; font-size: 20px; }
+
+.slots {
+    background-color: #39202c;
+    padding: 18px 78px 22px;
+    align-items: center;
+}
+.slots > *, .slots > VisualElement > *, .slots .card > * { position: relative; }
+.slots .heading {
+    width: 716px;
+    height: 120px;
+    padding-bottom: 15px;
+    font-size: 41px;
+    background-image: url("../Resources/Watercolor/ribbon.png");
+}
+.slots > .subtitle {
+    width: 836px;
+    height: 67px;
+    font-size: 21px;
+    background-image: url("../Resources/Watercolor/label.png");
+}
+.slots .row {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    flex-grow: 1;
+}
+.slots .card {
+    width: 463px;
+    height: 562px;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../Resources/Watercolor/paper.png");
+    padding: 50px 42px;
+}
+.slots .muted {
+    width: 245px;
+    height: 61px;
+    font-size: 23px;
+    color: #fff1ca;
+    background-image: url("../Resources/Watercolor/wood.png");
+}
+.slots .avatar {
+    width: 125px;
+    height: 125px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+.slots .section { font-size: 23px; height: 132px; width: 362px; }
+.slots .card .subtitle { font-size: 21px; width: 346px; height: 120px; }
+.slots Button { width: 326px; height: 67px; font-size: 22px; }
+.slots > Button { width: 421px; height: 84px; font-size: 26px; }
+.slots .section.danger { color: #992a3e; }
+
+.shop { background-image: url("../Resources/Watercolor/shop.png"); }
+
+.desk { background-image: url("../Resources/Watercolor/desk.png"); }
+
+.outside { background-image: url("../Resources/Watercolor/outside.png"); }
+
+.label { background-image: url("../Resources/Watercolor/label.png"); }
+
+.wood { background-image: url("../Resources/Watercolor/wood.png"); }
+
+.paper { background-image: url("../Resources/Watercolor/paper.png"); }
+
+.card { background-image: url("../Resources/Watercolor/card.png"); }
+
+.ribbon { background-image: url("../Resources/Watercolor/ribbon.png"); }
+
+.cloud { background-image: url("../Resources/Watercolor/cloud.png"); }
+
+.pot { background-image: url("../Resources/Watercolor/pot.png"); }
+
+.goblin { background-image: url("../Resources/Watercolor/goblin.png"); }
+
+.moon { background-image: url("../Resources/Watercolor/moon.png"); }
+
+.gear { background-image: url("../Resources/Watercolor/gear.png"); }
+
+.coin { background-image: url("../Resources/Watercolor/coin.png"); }
+
+.parcel { background-image: url("../Resources/Watercolor/parcel.png"); }
+
+.book { background-image: url("../Resources/Watercolor/book.png"); }
+.slots { width: 1600px; height: 900px; }
+.page.slots Button { position: relative; }
+.entry { position: absolute; }
+#seal { -unity-background-scale-mode: scale-to-fit; }
+

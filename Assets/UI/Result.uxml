@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page shop" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement name="patient-art" class="paint portrait" style="left: 55px; top: 117px; width: 612px; height: 600px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 174px; top: 719px; width: 377px; height: 74px;" picking-mode="Ignore"/>
+        <ui:Label name="patient" class="ink title" style="left: 204.16px; top: 719px; width: 316.68px; height: 74px; font-size: 31px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint card" style="left: 707px; top: 151px; width: 832px; height: 536px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" style="left: 861px; top: 211px; width: 526px; height: 103px; font-size: 34px;" picking-mode="Ignore"/>
+        <ui:Label name="dialog" class="ink " style="left: 822px; top: 311px; width: 598px; height: 159px; font-size: 29px;" picking-mode="Ignore"/>
+        <ui:VisualElement class="paint label" style="left: 842px; top: 492px; width: 563px; height: 91px;" picking-mode="Ignore"/>
+        <ui:Label name="payment" class="ink title" style="left: 887.04px; top: 492px; width: 472.91999999999996px; height: 91px; font-size: 23px;" picking-mode="Ignore"/>
+        <ui:Button name="next" class="primary" style="left: 837px; top: 747px; width: 571px; height: 101px; font-size: 30px;"/>
+    </ui:VisualElement>
+</ui:UXML>

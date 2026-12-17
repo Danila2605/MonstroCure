@@ -1,0 +1,82 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="page desk" style="left: 0px; top: 0px; width: 1600px; height: 900px;">
+        <ui:VisualElement class="paint ribbon" style="left: 420px; top: 16px; width: 760px; height: 116px;" picking-mode="Ignore"/>
+        <ui:Label name="heading" class="ink title" text="Атлас ингредиентов" style="left: 496px; top: 24px; width: 608px; height: 84px; font-size: 36px;" picking-mode="Ignore"/>
+        <ui:Button name="tab-0" class="tab" text="Полка 1" style="left: 491px; top: 137px; width: 306px; height: 58px; font-size: 22px;"/>
+        <ui:Button name="tab-1" class="tab" text="Полка 2" style="left: 803px; top: 137px; width: 306px; height: 58px; font-size: 22px;"/>
+        <ui:VisualElement class="paint label" style="left: 535px; top: 209px; width: 530px; height: 68px;" picking-mode="Ignore"/>
+        <ui:Label name="selection" class="ink" text="Выберите ингредиент" style="left: 574px; top: 220px; width: 452px; height: 47px; font-size: 21px;" picking-mode="Ignore"/>
+        <ui:Button class="atlas-item" name="item-0" style="left: 46px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-0" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Болотный мох" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Мягкие зелёные волокна" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="10 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-1" style="left: 349px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-1" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Ночная роса" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Собирают после заката" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="15 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-2" style="left: 652px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-2" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Лунная пыль" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Мерцающий порошок" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="20 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-3" style="left: 955px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-3" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Сонный гриб" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Растёт под елями" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="12 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-4" style="left: 1258px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-4" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Звездоцвет" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Светится на рассвете" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="14 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-5" style="left: 46px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-5" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Янтарная смола" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Застывшие капли сосны" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="16 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-6" style="left: 349px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-6" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Морозная мята" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Листья с ледяной каймой" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="8 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-7" style="left: 652px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-7" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Эхо-кристалл" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Звенит в лунном свете" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="18 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-8" style="left: 955px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-8" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Огнеягода" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Согревает даже в мороз" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="11 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button class="atlas-item" name="item-9" style="left: 1258px; top: 291px; width: 297px; height: 424px;">
+            <ui:VisualElement class="paint paper" style="left: 0px; top: 0px; width: 297px; height: 424px;" picking-mode="Ignore"/>
+            <ui:VisualElement name="icon-9" class="paint icon" style="left: 79px; top: 51px; width: 140px; height: 140px;" picking-mode="Ignore"/>
+            <ui:Label class="ink title" text="Перо совы" style="left: 26px; top: 201px; width: 245px; height: 48px; font-size: 23px;" picking-mode="Ignore"/>
+            <ui:Label class="ink green" text="Мягкое перо ночной птицы" style="left: 40px; top: 250px; width: 217px; height: 72px; font-size: 21px;" picking-mode="Ignore"/>
+            <ui:Label class="ink muted" text="13 монет" style="left: 45px; top: 333px; width: 207px; height: 40px; font-size: 20px;" picking-mode="Ignore"/>
+        </ui:Button>
+        <ui:Button name="back" class="secondary" text="К рецепту" style="left: 137px; top: 758px; width: 410px; height: 96px; font-size: 26px;"/>
+        <ui:Button name="confirm" class="primary" text="Восстановить рецепт" style="left: 800px; top: 758px; width: 654px; height: 96px; font-size: 26px;"/>
+    </ui:VisualElement>
+</ui:UXML>
